@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: batch_stock_processor
+
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  h2:
+    console:
+      enabled: true
+
+  batch:
+    job:
+      enabled: true         # Run the batch job automatically on startup
+    jdbc:
+      initialize-schema: always   # Auto-create Spring Batch tables
+
+logging:
+  level:
+    org.springframework.batch: INFO
